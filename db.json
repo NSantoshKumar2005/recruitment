@@ -1,0 +1,125 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "admin123"
+    },
+    {
+      "id": "2",
+      "name": "Recruiter",
+      "email": "recruiter@gmail.com",
+      "password": "recruit123"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "2",
+      "title": "Python Developer",
+      "company": "Infosys",
+      "location": "Bangalore",
+      "type": "Full Time",
+      "experience": "1 Year",
+      "salary": 800000,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+      "description": "Develop backend applications using Python and Flask.",
+      "skills": [
+        "Python",
+        "Flask",
+        "MySQL",
+        "REST API"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Java Developer",
+      "company": "TCS",
+      "location": "Chennai",
+      "type": "Full Time",
+      "experience": "2 Years",
+      "salary": 900000,
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+      "description": "Build enterprise applications using Java and Spring Boot.",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "SQL",
+        "Hibernate"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "UI/UX Designer",
+      "company": "Adobe",
+      "location": "Pune",
+      "type": "Remote",
+      "experience": "3 Years",
+      "salary": 1100000,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+      "description": "Design modern user interfaces and improve user experience.",
+      "skills": [
+        "Figma",
+        "Adobe XD",
+        "Photoshop",
+        "Illustrator"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Cloud Engineer",
+      "company": "Amazon",
+      "location": "Hyderabad",
+      "type": "Full Time",
+      "experience": "2 Years",
+      "salary": 1500000,
+      "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa",
+      "description": "Manage AWS cloud infrastructure and deployments.",
+      "skills": [
+        "AWS",
+        "EC2",
+        "S3",
+        "IAM",
+        "CloudWatch"
+      ],
+      "qualification": "B.Tech",
+      "jobType": "Full Time"
+    },
+    {
+      "id": "6",
+      "title": "DevOps Engineer",
+      "company": "Microsoft",
+      "location": "Noida",
+      "type": "Hybrid",
+      "experience": "3 Years",
+      "salary": 1700000,
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31",
+      "description": "Automate deployments using Docker and Kubernetes.",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "Linux",
+        "CI/CD"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Data Analyst",
+      "company": "Deloitte",
+      "location": "Mumbai",
+      "type": "Full Time",
+      "experience": "1 Year",
+      "salary": 700000,
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71",
+      "description": "Analyze business data and prepare reports.",
+      "skills": [
+        "SQL",
+        "Power BI",
+        "Excel",
+        "Python"
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

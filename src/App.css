@@ -1,0 +1,27 @@
+/* ==========================================
+   Recruitment Management System
+   App.css
+   ========================================== */
+
+/*
+  Most of the application's styling is handled
+  inside index.css.
+
+  This file is intentionally kept minimal.
+*/
+
+#root{
+  width:100%;
+}
+
+main{
+  min-height:calc(100vh - 80px);
+}
+
+button{
+  transition:.3s ease;
+}
+
+button:hover{
+  cursor:pointer;
+}

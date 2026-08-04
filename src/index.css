@@ -1,0 +1,542 @@
+/* ===========================
+   GLOBAL
+=========================== */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial,sans-serif;
+  background:linear-gradient(135deg,#eef5ff,#ffffff);
+  color:#1e293b;
+  min-height:100vh;
+}
+
+a{
+  text-decoration:none;
+}
+
+main{
+  width:90%;
+  max-width:1200px;
+  margin:30px auto;
+}
+
+h1{
+  margin-bottom:20px;
+  color:#14532d;
+}
+
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+nav{
+  display:flex;
+  gap:25px;
+  align-items:center;
+  padding:20px 40px;
+  background:linear-gradient(135deg,#14532d,#16a34a);
+  box-shadow:0 5px 15px rgba(22,163,74,.25);
+}
+
+nav a{
+  color:white;
+  font-weight:bold;
+}
+
+nav a:hover{
+  color:#dcfce7;
+}
+
+
+/* ===========================
+   ADD JOB BUTTON
+=========================== */
+
+.add-btn{
+
+  display:inline-block;
+
+  margin-bottom:25px;
+
+  padding:12px 20px;
+
+  border-radius:8px;
+
+  color:white;
+
+  background:linear-gradient(135deg,#16a34a,#22c55e);
+
+  font-weight:bold;
+
+}
+
+.add-btn:hover{
+
+  background:linear-gradient(135deg,#15803d,#16a34a);
+
+}
+
+
+/* ===========================
+   FILTERS
+=========================== */
+
+.filters{
+
+  display:flex;
+
+  gap:15px;
+
+  flex-wrap:wrap;
+
+  margin-bottom:30px;
+
+}
+
+.filters input,
+.filters select{
+
+  padding:12px;
+
+  border:1px solid #ddd;
+
+  border-radius:10px;
+
+  min-width:220px;
+
+  font-size:16px;
+
+}
+
+.filters input:focus,
+.filters select:focus{
+
+  outline:none;
+
+  border-color:#16a34a;
+
+}
+
+
+/* ===========================
+   JOB GRID
+=========================== */
+
+.jobs{
+
+  display:grid;
+
+  grid-template-columns:repeat(3,1fr);
+
+  gap:25px;
+
+}
+
+
+/* ===========================
+   JOB CARD
+=========================== */
+
+.card{
+
+  background:white;
+
+  border-radius:15px;
+
+  overflow:hidden;
+
+  box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+  transition:.3s;
+
+}
+
+.card:hover{
+
+  transform:translateY(-8px);
+
+  box-shadow:0 15px 30px rgba(22,163,74,.25);
+
+}
+
+.card img{
+
+  width:100%;
+
+  height:160px;
+
+  object-fit:cover;
+
+}
+
+.card h3{
+
+  padding:12px 15px 5px;
+
+  font-size:20px;
+
+  color:#14532d;
+
+}
+
+.card p{
+
+  padding:4px 15px;
+
+  color:#64748b;
+
+  font-size:14px;
+
+}
+
+
+/* ===========================
+   CARD BUTTONS
+=========================== */
+
+.card-actions{
+
+  display:flex;
+
+  flex-wrap:wrap;
+
+  gap:8px;
+
+  padding:12px;
+
+}
+
+.view-btn,
+.edit-btn,
+.delete-btn,
+.submit-btn{
+
+  flex:1;
+
+  padding:8px;
+
+  border:none;
+
+  border-radius:8px;
+
+  color:white;
+
+  cursor:pointer;
+
+  font-weight:bold;
+
+  font-size:14px;
+
+}
+
+.view-btn{
+
+  background:#2563eb;
+
+}
+
+.edit-btn{
+
+  background:#16a34a;
+
+}
+
+.delete-btn{
+
+  background:#dc2626;
+
+}
+
+.submit-btn{
+
+  background:#7c3aed;
+
+}
+
+.view-btn:hover,
+.edit-btn:hover,
+.delete-btn:hover,
+.submit-btn:hover{
+
+  opacity:.9;
+
+}
+
+
+/* ===========================
+   DETAILS PAGE
+=========================== */
+
+.details{
+
+  background:white;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+.details img{
+
+  width:100%;
+
+  height:420px;
+
+  object-fit:cover;
+
+  border-radius:15px;
+
+  margin-bottom:20px;
+
+}
+
+.details h3{
+
+  color:#16a34a;
+
+}
+
+
+/* ===========================
+   FORM
+=========================== */
+
+.form-container{
+
+  max-width:700px;
+
+  margin:auto;
+
+  background:white;
+
+  padding:35px;
+
+  border-radius:20px;
+
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.form-container input,
+.form-container textarea,
+.form-container select{
+
+  width:100%;
+
+  padding:14px;
+
+  margin-bottom:18px;
+
+  border:2px solid #e2e8f0;
+
+  border-radius:10px;
+
+  font-size:16px;
+
+}
+
+.form-container input:focus,
+.form-container textarea:focus,
+.form-container select:focus{
+
+  outline:none;
+
+  border-color:#16a34a;
+
+}
+
+.submit-btn{
+
+  width:100%;
+
+  padding:14px;
+
+  border-radius:10px;
+
+  background:linear-gradient(135deg,#16a34a,#22c55e);
+
+  font-size:16px;
+
+}
+
+
+/* ===========================
+   LOGIN / REGISTER
+=========================== */
+
+.auth-container{
+
+  min-height:70vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+}
+
+.auth-card{
+
+  width:100%;
+
+  max-width:450px;
+
+  background:white;
+
+  padding:40px;
+
+  border-radius:20px;
+
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.auth-card input{
+
+  width:100%;
+
+  padding:14px;
+
+  margin-bottom:18px;
+
+  border:2px solid #e2e8f0;
+
+  border-radius:10px;
+
+  font-size:16px;
+
+}
+
+.auth-card input:focus{
+
+  outline:none;
+
+  border-color:#16a34a;
+
+}
+
+.auth-btn{
+
+  width:100%;
+
+  padding:14px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:linear-gradient(135deg,#16a34a,#22c55e);
+
+  color:white;
+
+  font-size:16px;
+
+  font-weight:bold;
+
+  cursor:pointer;
+
+}
+
+
+/* ===========================
+   SAVED JOBS
+=========================== */
+
+.favorites-grid{
+
+  display:grid;
+
+  grid-template-columns:repeat(3,1fr);
+
+  gap:20px;
+
+}
+
+.favorite-card{
+
+  background:white;
+
+  border-radius:15px;
+
+  overflow:hidden;
+
+}
+
+.favorite-card img{
+
+  width:100%;
+
+  height:160px;
+
+  object-fit:cover;
+
+}
+
+.favorite-content{
+
+  padding:20px;
+
+}
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:1024px){
+
+.jobs,
+.favorites-grid{
+
+  grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+nav{
+
+  flex-wrap:wrap;
+
+  justify-content:center;
+
+}
+
+.filters{
+
+  flex-direction:column;
+
+}
+
+.jobs,
+.favorites-grid{
+
+  grid-template-columns:1fr;
+
+}
+
+.card img{
+
+  height:200px;
+
+}
+
+.details img{
+
+  height:250px;
+
+}
+
+}
